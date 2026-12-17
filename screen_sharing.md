@@ -103,9 +103,11 @@ sudo apt install gnome-shell-extension-manager
 ## 利用にあたって
 すべての人が同じように成功するとは限らないため、随時ＰＣの設定を確認しながら行ってください。
 
-以下、未確認です
-・xrdpの必要性
-```sudo apt update
+以下、未確認です  
+・xrdpの必要性  
+```
+sudo apt update
 sudo apt install -y xrdp
-sudo systemctl enable --now xrdp```
+sudo systemctl enable --now xrdp
+```  
 ・複数のPCから一台のPCへの同時接続
