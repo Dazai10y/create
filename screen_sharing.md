@@ -5,7 +5,7 @@
 > [!NOTE]
 > ☆**前提条件**  
 > WindowsとUbuntu間で **SSH接続できること** が大前提となります。  
-> SSH接続の方法は [こちら（Issue #9）](https://github.com/shinei1552/erasers_cup_2026/issues/9) を参照してください。
+> SSH接続の方法は [こちら（Issue #9）](https://github.com/shuuun15/erasers_cup_2026/issues/9) を参照してください。
 
 ---
 
